@@ -40,6 +40,6 @@ to
 ```lua
 local CELL_SIZE = 2 -- 1-9 
 ```
-make sure to save it. Incase the game is already running type `/reload` in order to active the changes. As a result the cells at the top left corner should appear bigger.
+make sure to save it. Incase the game is already running type `/reload` in order to active the changes. As a result the cells at the top left corner should appear bigger. With this change it is less likely to bleed one cell to an another cells location due rounding errors.
 
 

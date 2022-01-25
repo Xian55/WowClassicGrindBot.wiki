@@ -18,15 +18,16 @@ In this topic I would like give a few handy tips how to create a good one. These
 
 ### Increase addon cell size
 
-With some game resolutions and windows GUI scale combo, its really hard to create a good `FrameConfiguration`. That case you can try increase the `CELL_SIZE` which is by default `1`. To do that first you have to find out what game version you are running. Then have to remember what `Title` you named the addon, during the `Addon Config` process.
+With some game resolution and windows GUI scale combo, its really hard to create a good `FrameConfiguration`. That case you can try increase the `CELL_SIZE` which is by default `1`. With this change it is less likely to bleed one cell to an another cells location due rounding errors.
 
-`{AddonTitle}`
-* Let the addon title be = `Deluge`
+To do that first have to find out what game version is running. Then have to remember what name you put in the addon `Title`, during the `Addon Config` process.
 
-`{GameVersion}`
-This one is actually tricky because you can run **Season of Mastery** or **Classic TBC**
+`{GameVersion}` can run either run **Season of Mastery** or **Classic TBC**
 * `C:\Program Files (x86)\World of Warcraft\_classic_era_\` -> **Season of Mastery**
 * `C:\Program Files (x86)\World of Warcraft\_classic_\`     -> **Classic TBC**
+
+`{AddonTitle}`
+* Let the addon title be = `Deluge` for this example
 
 Navigate to the following location
 * `{GameVersion}\Interface\AddOns\{AddonTitle}\{AddonTitle}.lua`
@@ -40,6 +41,8 @@ to
 ```lua
 local CELL_SIZE = 2 -- 1-9 
 ```
-make sure to save it. Incase the game is already running type `/reload` in order to active the changes. As a result the cells at the top left corner should appear bigger. With this change it is less likely to bleed one cell to an another cells location due rounding errors.
+Make sure to save it. Incase the game is already running type `/reload` in order to active the changes. 
+
+As a result the cells at the top left corner should appear bigger.
 
 

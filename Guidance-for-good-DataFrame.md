@@ -18,7 +18,7 @@ In this topic I would like give a few handy tips how to create a good one. These
 
 ### Increase addon cell size
 
-With some game resolutions and windows GUI scale combo, its really hard to create a good `FrameConfiguration`. That case you can try increase the `cellSize` which is by default `1`. To do that first you have to find out what game version you are running. Then have to remember what `Title` you named the addon, during the `Addon Config` process.
+With some game resolutions and windows GUI scale combo, its really hard to create a good `FrameConfiguration`. That case you can try increase the `CELL_SIZE` which is by default `1`. To do that first you have to find out what game version you are running. Then have to remember what `Title` you named the addon, during the `Addon Config` process.
 
 `AddonTitle`
 * Let the addon title be = `dtc`

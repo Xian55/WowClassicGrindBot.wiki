@@ -3,7 +3,7 @@ Making a good `FrameConfiguration` is essential in order to reliably obtain the 
 In this topic I would like give a few handy tips how to create a good one. These steps attempts to give some guides about how create the best `DataFrames`.
 
 1. Make sure the in-game camera is still.
-1. The background at the top left corner of the screen is still, there are no movement.
+1. The background at the top left corner of the game window is still, there are no movement.
 
 ### Good example
 * ![Good background](https://user-images.githubusercontent.com/367101/150934501-29b0c7d3-b509-4bc1-b95f-06fccdf81685.png)

@@ -8,7 +8,7 @@ In this topic I would like give a few handy tips how to create a good one. These
 ### Good example
 * ![Good background](https://user-images.githubusercontent.com/367101/150934501-29b0c7d3-b509-4bc1-b95f-06fccdf81685.png)
 * There are no meaningful color difference.
-* In my experience darker background color around the top left corner yields better result.
+* Darker background color around the top left corner yields better result.
 
 ### Bad example
 * ![Bad background](https://user-images.githubusercontent.com/367101/150934815-371850a6-7ba4-4ce4-ba10-33e33d612caf.png)

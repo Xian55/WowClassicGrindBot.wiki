@@ -1,6 +1,6 @@
 Making a good `FrameConfiguration` is essential in order to reliably obtain the in-game state to the backend.
 
-In this topic I would like give a few handy tips how to create a good one. These steps attempts to give some guides about how create the best `DataFrames`.
+In this topic I would like give a few handy tips how to create a good one. These steps attempts to give some guides about how create the best `DataFrame`.
 
 1. Make sure the in-game camera is still.
 1. The background at the top left corner of the game window is still, there are no movement.

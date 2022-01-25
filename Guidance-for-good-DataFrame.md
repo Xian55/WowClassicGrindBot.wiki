@@ -33,7 +33,7 @@ Navigate to the following location
 * `{GameVersion}\Interface\AddOns\{AddonTitle}\{AddonTitle}.lua`
 * example `C:\Program Files (x86)\World of Warcraft\_classic_\Interface\AddOns\Deluge\Deluge.lua`
 
-Open the previously mentioned file and find the following text and edit from
+Open the previously mentioned file and find the following text and edit from - around 17th line
 ```lua
 local CELL_SIZE = 1 -- 1-9 
 ```

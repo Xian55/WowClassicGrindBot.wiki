@@ -18,7 +18,7 @@ In this topic I would like give a few handy tips how to create a good one. These
 
 ### (Optional) New way - Increase addon cell size
 
-Please look at https://github.com/Xian55/WowClassicGrindBot/pull/402
+Please look at [PR 402](https://github.com/Xian55/WowClassicGrindBot/pull/402)
 
 ---
 

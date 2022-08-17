@@ -16,7 +16,13 @@ In this topic I would like give a few handy tips how to create a good one. These
 
 ---
 
-### (Optional) Increase addon cell size
+### (Optional) New way - Increase addon cell size
+
+Please look at https://github.com/Xian55/WowClassicGrindBot/pull/402
+
+---
+
+### (Optional) Old way - Increase addon cell size
 
 With some game resolution and windows GUI scale combo, its really hard to create a good `FrameConfiguration`. That case you can try increase the `CELL_SIZE` which is by default `1`. With this change it is less likely to bleed one cell to an another cells location due rounding errors.
 

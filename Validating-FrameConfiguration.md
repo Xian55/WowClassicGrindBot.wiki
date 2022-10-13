@@ -32,7 +32,8 @@ The rest of the cells have to be validated by the user. Obviously no need to che
 ![Player comp](https://user-images.githubusercontent.com/367101/149630802-ffef0cd3-fbd4-4e22-9ea1-485785c76f67.png)
 ![Player Component 3](https://user-images.githubusercontent.com/367101/149630746-a27cd0d0-d085-4a6d-985e-e1227e5a8c2e.png)
 * Press the `Init State` button in order to start the obtain the BagItems / Actionbar / SpellBook / Talent
-* You should see the corresponding values incrementing.
+* In the game chat should see, `Flush State` message.
+* Should see the corresponding values incrementing at BlazorServer.
 * You can add up your spent talent points in the in-game talent window
 * [Actionbar](https://wowwiki-archive.fandom.com/wiki/ActionSlot) reflects what is the highest used slot index.
 

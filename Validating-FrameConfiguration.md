@@ -34,7 +34,7 @@ The rest of the cells have to be validated by the user. Obviously no need to che
 * Press the `Init State` button in order to start the obtain the BagItems / Actionbar / SpellBook / Talent
 * You should see the corresponding values incrementing.
 * You can add up your spent talent points in the in-game talent window
-* You can add up how many actionbar slot items are used. _if you see +1 its okay_
+* [Actionbar](https://wowwiki-archive.fandom.com/wiki/ActionSlot) reflects what is the highest used slot index.
 
 ### 5. Goals Component - Have any npc selected as target
 ![Goals component](https://user-images.githubusercontent.com/367101/149630888-c290ea8f-fc72-4d4b-93c3-1f5b4fbfab8a.png)

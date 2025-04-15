@@ -1,5 +1,14 @@
 Making a good `FrameConfiguration` is essential in order to reliably obtain the in-game state to the backend.
 
+Be sure to disable any kind of third party software which changes the image output for example [f.lux](https://justgetflux.com/). Windows night light does not interfere.
+
+Be sure to disable the in-game glow effect with
+```
+/console ffxGlow 0
+```
+and the color balance is set to default
+![image](https://github.com/user-attachments/assets/f31dca91-e5ce-47b3-a5c8-155766a65512)
+
 In this topic I would like give a few handy tips how to create a good one. These steps attempts to give some guides about how create the best `DataFrame`.
 
 1. Make sure the in-game camera is still.

@@ -7,7 +7,12 @@ Be sure to disable the in-game glow effect with
 /console ffxGlow 0
 ```
 and the color balance is set to default
+
 ![image](https://github.com/user-attachments/assets/f31dca91-e5ce-47b3-a5c8-155766a65512)
+
+Sample image of the Dwarf/Gnome starting zone
+![image](https://github.com/user-attachments/assets/67aab1a9-d24c-42eb-b889-875c2c7edf1d)
+
 
 In this topic I would like give a few handy tips how to create a good one. These steps attempts to give some guides about how create the best `DataFrame`.
 

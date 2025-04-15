@@ -45,7 +45,7 @@ local CELL_SIZE = 1 -- 1-9
 ```
 to
 ```lua
-local CELL_SIZE = 2 -- 1-9 
+local CELL_SIZE = 3 -- 1-9 
 ```
 Make sure to save it. Incase the game is already running type `/reload` in order to active the changes. 
 
